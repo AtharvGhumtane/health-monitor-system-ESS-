@@ -1,0 +1,52 @@
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700;900&family=DM+Sans:wght@300;400;500&display=swap');
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --bg-deep:       #050d1a;
+  --bg-mid:        #0a1628;
+  --bg-card:       #0f1e35;
+  --bg-glass:      rgba(15, 30, 53, 0.7);
+  --border:        rgba(0, 200, 255, 0.12);
+  --border-glow:   rgba(0, 200, 255, 0.35);
+  --accent-cyan:   #00c8ff;
+  --accent-teal:   #00ffb3;
+  --accent-amber:  #ffb800;
+  --accent-red:    #ff4d6d;
+  --accent-green:  #22c55e;
+  --text-primary:  #e0f4ff;
+  --text-muted:    #5d8ba8;
+  --text-dim:      #2e5066;
+  --font-display:  'Orbitron', monospace;
+  --font-body:     'DM Sans', sans-serif;
+  --radius-sm:     6px;
+  --radius-md:     12px;
+  --radius-lg:     18px;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  background-color: var(--bg-deep);
+  color: var(--text-primary);
+  min-height: 100vh;
+  background-image:
+    radial-gradient(ellipse 80% 50% at 50% -10%, rgba(0, 200, 255, 0.07), transparent),
+    radial-gradient(ellipse 40% 30% at 90% 80%, rgba(0, 255, 179, 0.04), transparent);
+  overflow-x: hidden;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: var(--bg-deep); }
+::-webkit-scrollbar-thumb { background: var(--text-dim); border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: var(--accent-cyan); }
+
+/* Utility */
+.text-muted { color: var(--text-muted); }
+.text-cyan  { color: var(--accent-cyan); }
+.text-teal  { color: var(--accent-teal); }
